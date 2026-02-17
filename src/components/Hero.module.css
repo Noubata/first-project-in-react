@@ -1,0 +1,17 @@
+.hero {
+  background-image: url('/public/Images/premium_photo-1661964071015-d97428970584.avif'); 
+  background-size: cover;         
+  background-position: center;     
+  height: 100vh;                   
+  display: flex;
+  flex-direction: column;          
+  justify-content: center;         
+  align-items: center;             
+  color: rgb(255, 255, 255);                    
+  text-align: center;
+  text-shadow: 2px 2px 8px black;  
+  padding: 0 20px;
+}
+.hero a{
+    text-decoration: none;
+}

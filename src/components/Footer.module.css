@@ -1,0 +1,18 @@
+.footer{
+    display: flex;
+    background-color: antiquewhite;
+}
+.footerMenu{
+    display: flex;
+    list-style: none;
+    text-decoration: none;   
+    gap: 70px;
+    margin-left: auto;
+    padding-right: 50px;
+}
+.footerMenu a{
+    color: black;
+    font-weight: normal;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+}
